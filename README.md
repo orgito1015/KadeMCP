@@ -1,5 +1,7 @@
 # KadeMCP — CTF Solver MCP Server
 
+![KadeMCP](Kade-MCP.png)
+
 > A [Model Context Protocol](https://modelcontextprotocol.io) server that turns Claude into a hands-on CTF solver.
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org)
@@ -16,10 +18,10 @@ Connect this server to Claude Desktop and Claude can **disassemble binaries, cra
 
 | Category | Tools |
 |---|---|
-| 🔩 **Reversing / Pwn** | `disassemble`, `strings_extract`, `checksec`, `run_binary`, `run_pwnscript` |
-| 🔐 **Crypto** | `decode_encode`, `hash_identify`, `hash_crack`, `xor_bruteforce`, `frequency_analysis`, `run_crypto` |
-| 🌐 **Web** | `http_request`, `fuzz_params`, `sqli_test`, `lfi_test`, `run_webscript` |
-| 🔍 **Forensics / Stego** | `file_info`, `binwalk_scan`, `hex_dump`, `stego_extract`, `metadata_dump`, `pcap_analyze`, `carve_strings` |
+|  **Reversing / Pwn** | `disassemble`, `strings_extract`, `checksec`, `run_binary`, `run_pwnscript` |
+|  **Crypto** | `decode_encode`, `hash_identify`, `hash_crack`, `xor_bruteforce`, `frequency_analysis`, `run_crypto` |
+|  **Web** | `http_request`, `fuzz_params`, `sqli_test`, `lfi_test`, `run_webscript` |
+|  **Forensics / Stego** | `file_info`, `binwalk_scan`, `hex_dump`, `stego_extract`, `metadata_dump`, `pcap_analyze`, `carve_strings` |
 
 ---
 
@@ -80,7 +82,7 @@ docker build -t kademcp .
 
 ## Tool reference
 
-### 🔩 Reversing / Pwn
+###  Reversing / Pwn
 
 | Tool | Description |
 |---|---|
@@ -90,7 +92,7 @@ docker build -t kademcp .
 | `run_binary` | Execute binary with optional stdin, capture output |
 | `run_pwnscript` | Run a full Python pwntools exploit — Claude writes it, this runs it |
 
-### 🔐 Crypto
+###  Crypto
 
 | Tool | Description |
 |---|---|
@@ -101,7 +103,7 @@ docker build -t kademcp .
 | `frequency_analysis` | Letter frequency for classical cipher cracking |
 | `run_crypto` | Arbitrary Python — pycryptodome, gmpy2, sympy available |
 
-### 🌐 Web
+###  Web
 
 | Tool | Description |
 |---|---|
@@ -111,7 +113,7 @@ docker build -t kademcp .
 | `lfi_test` | Path traversal / LFI payload testing |
 | `run_webscript` | Arbitrary Python — requests, BeautifulSoup4, httpx available |
 
-### 🔍 Forensics / Stego
+###  Forensics / Stego
 
 | Tool | Description |
 |---|---|
