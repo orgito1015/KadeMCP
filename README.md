@@ -1,4 +1,4 @@
-# KadeMCP — CTF Solver MCP Server
+# KadeMCP - CTF Solver MCP Server
 
 ![KadeMCP](Kade-MCP.png)
 
